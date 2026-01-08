@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h2>Welcome to my simple calculator page!</h2>
+<p id="numbers"></p>
+<p id="resultsum"></p>
+<p id="resultsub"></p>
+<p id="resultdiv"></p>
+<p id="resultmult"></p>
+<p id="resultrem"></p>
+<script>
+// Step 1: Get two numbers using prompt
+let num1 = Number(prompt("Enter the first number:"));
+let num2 = Number(prompt("Enter the second number:"));
+// Step 2: Perform operations
+let sum = num1 + num2;
+let sub = num1 - num2;
+let div = num1 / num2;
+let mult = num1 * num2;
+let rem = num % num2;
+// Step 3: Display numbers and results using document.write()
+// Display the numbers
+document.write("Numbers: " + + num1 + "and" + num2);
+document.write("<br>");
+// Display the sum
+document.write("Sum: " +sum);
+document.write("<br>");
+document.write("Difference: " +sub);
+document.write("<br>");
+document.write("Quotient: " +div);
+document.write("<br>");
+document.write("Product: " +mult);
+document.write("<br>");
+document.write("Remainder: " +rem);
+document.write("<br>");
+// Step 4: Display results using innerHTML
+// Display the numbers
+document.getElementById("numbers").innerHTML =
+"Numbers: " + num1 + "and" + num2 + "<br>";
+// Display the sum
+document.getElementById("resultsum").innerHTML =
+ "Sum: " + sum + "<br>";
+ document.getElementById("resultsub").innerHTML =
+ "Difference: " + sub + "<br>";
+ document.getElementById("resultdiv").innerHTML =
+ "Quotient: " + div + "<br>";
+ document.getElementById("resultmult").innerHTML =
+ "Product: " + mult + "<br>";
+ document.getElementById("resultrem").innerHTML =
+ "Remainder: " + rem + "<br>";
+</script>
+</body>
+</html
